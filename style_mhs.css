@@ -1,0 +1,179 @@
+:root {
+    --ungu: #a97fff;
+    --ungu-muda: #e8d9ff;
+    --putih: #ffffff;
+    --teks: #2b2b2b;
+    --shadow-card: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f7f7f7;
+    color: var(--teks);
+    padding: 30px;
+}
+
+/* ==== IDENTITAS (PRE) ==== */
+pre {
+    font-family: monospace;
+    white-space: pre-wrap;
+    margin: 20px 0;
+    padding: 10px;
+    background-color: var(--ungu-muda);
+    border-left: 5px solid var(--ungu);
+    border-radius: 5px;
+    font-size: 0.9em;
+    color: #4a4a4a;
+}
+
+h2 {
+    color: var(--ungu);
+    border-bottom: 2px solid var(--ungu-muda);
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+}
+
+/* ==== FORMULIR (tambahDataMhs.php) ==== */
+form {
+    background: var(--putih);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: var(--shadow-card);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+input[type="text"], input[type="number"], input[type="email"], input[type="password"],
+input[type="date"], textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 15px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus, input[type="email"]:focus, input[type="password"]:focus, textarea:focus {
+    border-color: var(--ungu);
+    outline: none;
+}
+
+
+input[type="submit"] {
+    background-color: var(--ungu);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+input[type="submit"]:hover {
+    background-color: #7c5aff;
+    transform: translateY(-2px);
+}
+
+/* ==== TABEL (tampilDataMhs.php) ==== */
+.data-container {
+    padding: 20px;
+    background: var(--putih);
+    border-radius: 15px;
+    box-shadow: var(--shadow-card);
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #eee;
+    padding: 12px;
+    text-align: left;
+    font-size: 0.9em;
+}
+
+th {
+    background-color: var(--ungu);
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tr:hover {
+    background-color: var(--ungu-muda);
+    transition: background-color 0.2s;
+}
+
+.add-link {
+    display: inline-block;
+    margin-bottom: 15px;
+    color: var(--ungu);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.add-link:hover {
+    text-decoration: underline;
+}
+
+table th:last-child, 
+table td:last-child {
+    text-align: center;
+    width: 150px; 
+    white-space: nowrap; 
+}
+
+.btn-action {
+    display: inline-block;
+    padding: 6px 12px;
+    margin: 0 2px;
+}
+
+.btn-action {
+    display: inline-block;     
+    padding: 8px 15px;          
+    text-decoration: none;     
+    border-radius: 6px;       
+    font-size: 14px;           
+    font-weight: 600;          
+    transition: all 0.3s ease;  
+    border: none;
+    margin: 0 4px;              
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+}
+
+
+.btn-edit {
+    background-color: #ffc107;
+    color: #333; 
+    border: 1px solid #e0a800;
+}
+
+.btn-edit:hover {
+    background-color: #e0a800;
+    transform: translateY(-2px); 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+
+.btn-delete {
+    background-color: #dc3545;
+    color: white; 
+    border: 1px solid #c82333;
+}
+
+.btn-delete:hover {
+    background-color: #c82333;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(220, 53, 69, 0.3);
+}
